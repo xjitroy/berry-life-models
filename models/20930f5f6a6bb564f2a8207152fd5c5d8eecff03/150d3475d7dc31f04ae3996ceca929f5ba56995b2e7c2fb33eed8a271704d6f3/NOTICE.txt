@@ -1,0 +1,16 @@
+Berry English Home voice – Gentle Wonder
+This voice is synthetic. It is not a recording of the audition line.
+
+Conditioning reference: Kyutai Unmute Voice Donation Project audio 3973,
+https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/3973.wav
+Donor consents to commercial and noncommercial TTS/voice generation use per
+section 5 of the Unmute Voice Donation Project Terms of Use (CC0 dedication):
+https://kyutai.org/next/legal/Terms%20of%20Use%20-%20Unmute%20Voice%20Donation%20Project%20v1.pdf
+Changes: original recording converted to mono 24 kHz float PCM and prepared with
+Silencio-2's prompt pause, fade, and frame padding. No pitch adjustment.
+The reference PCM is used as model input and is not played in the app.
+
+Silencio-2 by BlueRose Labs (CC BY 4.0 for weights),
+https://huggingface.co/BlueRoseLabs/Silencio-2/tree/20930f5f6a6bb564f2a8207152fd5c5d8eecff03
+Android model files are FP32 ONNX conversions of the pinned original.
+https://creativecommons.org/licenses/by/4.0/
