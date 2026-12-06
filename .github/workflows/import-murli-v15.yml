@@ -22,7 +22,8 @@ jobs:
           test ! -e "$MODEL_PATH"
           mkdir -p "$MODEL_PATH/onnx"
           for asset in murli_v15_cfm_step.onnx murli_v15_frontend.onnx vocos_24khz.onnx tokenizer_v15.json; do
-            curl -fLsS --retry 3 --output "$MODEL_PATH/onnx/$asset" "$UPSTREAM/onnx/$asset"
+            echo "Fetching $asset"
+            curl -fLsS --retry 3 --output "$MODEL_PATH/onnx/$asset" "$UPSTREAM/$asset?download=true"
           done
           (
             cd "$MODEL_PATH/onnx"
